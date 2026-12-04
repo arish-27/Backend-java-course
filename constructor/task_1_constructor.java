@@ -1,3 +1,4 @@
+package constructor;
 
 class Student {
     int studentId;
